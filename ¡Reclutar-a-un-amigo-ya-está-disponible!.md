@@ -1,5 +1,7 @@
 # Nuevo sistema de reclutamiento de amigos
 
+![RAF_3d](https://user-images.githubusercontent.com/2810187/136001918-e62bf74a-94ca-4d7e-9da3-c01cbdb458eb.jpg)
+
 ### ¡Diga su ID de cuenta a sus amigos!
 Escribe `.raf` en el juego para conocer el número de identificación de tu cuenta para la función [Reclutar un amigo](https://www.azerothcore.org/catalogue-details.html?id=348862524). También puedes ver el número desde el sitio web. Allí aparece como **"Código personal de reclutamiento"**. Dáselo a tus amigos para que puedan incluirte como su reclutador.
 
